@@ -1,0 +1,19 @@
+/* Replace or extend these arrays to add campaign examples. All image values may be local paths. */
+window.portfolioContent = {
+  social: [
+    {type:'GAME DAY', title:'THIS IS<br><em>OUR</em> COURT.', photo:'https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=900&q=80', label:'INSTAGRAM POST', name:'Game-day announcement', caption:'[Add confirmed matchup, date, time, venue, ticket details, and official call to action.]', purpose:'Create a clear, shareable invitation before tipoff.'},
+    {type:'COUNTDOWN', title:'THE<br><em>COUNTDOWN</em><br>IS ON.', photo:'https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=900&q=80', label:'STORY SERIES', name:'Countdown sequence', caption:'[Add approved countdown frames and confirmed game information.]', purpose:'Build anticipation with repeat story reminders.'},
+    {type:'YOUR STAGS', title:'MEET<br>THE <em>STAGS.</em>', photo:'https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=900&q=80', label:'PLAYER SPOTLIGHT', name:'Player introduction', caption:'[Add approved player name, bio, photo, and quote after verification.]', purpose:'Introduce the people behind the program.'},
+    {type:'YOU’RE UP', title:'PICK<br>THE <em>VIBE.</em>', photo:'https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=900&q=80', label:'POLL / INTERACTIVE', name:'Student poll', caption:'[Sample prompt: Which song gets you ready for game day? Replace with approved poll.]', purpose:'Invite student participation and feedback.'}
+  ],
+  stories: [
+    {category:'CAMPUS / COMMUNITY', title:'The student section: a place to find your people', image:'https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=800&q=80', summary:'[Article placeholder] Explore how a shared game-day experience can bring students together. Add verified student voices and approved quotes.', purpose:'Make attendance feel welcoming to students who may be new to basketball.'},
+    {category:'PROGRAM / PROFILE', title:'Meet the people behind Fairfield basketball', image:'https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=800&q=80', summary:'[Article placeholder] Build a profile using confirmed program information, approved interviews, and verified details.', purpose:'Offer audiences a human connection to the program.'},
+    {category:'GAME DAY / GUIDE', title:'Your guide to joining us on game day', image:'https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=800&q=80', summary:'[Article placeholder] Provide confirmed venue, schedule, access, ticketing, and event information in one easy-to-use story.', purpose:'Reduce uncertainty and make it simpler to attend.'}
+  ],
+  flyers: [
+    {title:'The<br><em>invitation.</em>', image:'https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=900&q=80', label:'AWARENESS / CAMPUS POSTER', caption:'Use in residence halls and high-traffic campus locations to introduce the campaign.', purpose:'PURPOSE · BUILD AWARENESS', details:'[CONFIRMED DATE] · [TIME] · [VENUE]'},
+    {title:'The<br><em>countdown.</em>', image:'https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=900&q=80', label:'REMINDER / DIGITAL & PRINT', caption:'Distribute as a timely reminder through approved campus screens and student channels.', purpose:'PURPOSE · PROMPT ATTENDANCE', details:'[CONFIRMED MATCHUP] · [DATE]'},
+    {title:'The<br><em>moment.</em>', image:'https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=900&q=80', label:'ENGAGEMENT / STUDENT CENTER', caption:'Invite students to take part in the atmosphere and share a campus moment.', purpose:'PURPOSE · INSPIRE PARTICIPATION', details:'BE PART OF THE STAGS · [APPROVED CTA]'}
+  ]
+};
