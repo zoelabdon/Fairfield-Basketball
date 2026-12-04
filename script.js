@@ -8,6 +8,7 @@
     $('#dialog-kicker').textContent = item.format || item.kind || item.category || type;
     $('#dialog-title').textContent = item.title.replace(/<[^>]*>/g, ' ').replace(/\s+/g,' ').trim();
     $('#dialog-summary').textContent = item.caption || item.deck || item.body || '';
+    $('#dialog-body').textContent = item.body || '';
     $('#dialog-purpose').textContent = item.purpose || 'Add the purpose for this campaign material.';
     $('#dialog-audience').textContent = `${item.audience || ''}${item.next ? ` ${item.next}` : ''}`;
     $('#dialog-image').src = item.image || '';
